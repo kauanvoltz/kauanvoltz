@@ -88,9 +88,3 @@ Sou uma pessoa honesta, tranquila e gosto de trabalhar com gente que valoriza co
 - LinkedIn: https://www.linkedin.com/in/kauan-voltz-fagundes-03886a219
 </details>
 
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kauanvoltz&show_icons=true&theme=transparent" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kauanvoltz&layout=compact&theme=transparent" height="160" />
-</p>
